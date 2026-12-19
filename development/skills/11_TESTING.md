@@ -14,7 +14,7 @@ No test runner, fixtures, mocks, test suites, build workflow or coverage reports
 | Walk the guide's sample web build through a beta failure. | `WCN.01.0.017b` → `WCN.01.0.017b2` → `WCN.01.0.017rc` after passing. | Candidate iteration incorrectly changes the build or carries the suffix to the next stage (04 #3). |
 | Compare release tables to local history. | Each claimed real tag needs a corresponding ref and commit in its owning repo. The initial tables are empty. | Template examples become reported releases (06 #2). |
 
-When a research CSV exists, parse it as CSV (PowerShell's `Import-Csv` is available). Check the literal header against `sense-making.md`, seven allowed factor names, at least two findings and three credible sources per factor, independent integer scores from 1 to 5 and no total. Check each finding and APA entry against its 256-character limit, raw double-quote escaping and cited source. A parser alone cannot detect a fabricated citation or determine whether the research answers the brief (04 #5).
+When a research CSV exists, parse it as CSV (PowerShell's `Import-Csv` is available). Check the literal header against `planning/sense-making.md`, seven allowed factor names, at least two findings and three credible sources per factor, independent integer scores from 1 to 5 and no total. Check each finding and APA entry against its 256-character limit, raw double-quote escaping and cited source. A parser alone cannot detect a fabricated citation or determine whether the research answers the brief (04 #5).
 
 ## First executable checks (proposed)
 

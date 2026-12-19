@@ -24,6 +24,6 @@
 
 ### 4. Prepare the environmental scan
 1. Read the latest business brief and identify the study's focal issue. The initial brief still has placeholder descriptions. Document the focus before gathering findings or the sources may support the wrong study.
-2. Follow the source-verification and scoring instructions in `pasada-specs/sense-making.md`. Check the field order, quotas, limits and quoting (04 #5, 11).
+2. Follow the source-verification and scoring instructions in `pasada-specs/planning/sense-making.md`. Check the field order, quotas, limits and quoting (04 #5, 11).
 3. The specified output path is `pasada-specs/planning/sense-making.csv`. A rough lead with an unverified source belongs in review notes until verified.
 4. add what surprised you to `INBOX.md`

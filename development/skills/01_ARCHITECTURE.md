@@ -34,4 +34,4 @@ Separate repositories permit separate histories and tags. **Inferred cost:** a r
 2. Record the first client/API identity and data flow so authorization, location handling and retention can be checked end to end.
 3. Record the first reproducible build and artifact identity per product so the release policy can be rehearsed.
 
-Sources: [business brief](../business-logic-v1.0.md) and [Git policy](../git-guidelines.md).
+Sources: [business brief](../../analysis/business-logic-v1.0.md) and [Git policy](../git-guidelines.md).

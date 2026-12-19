@@ -20,9 +20,9 @@ The **pre-commit snapshot** refers to the local working trees inspected on 2026-
 
 | Source | SHA-256 prefix | What it establishes |
 |---|---|---|
-| [Business Logic v1.0](../business-logic-v1.0.md) | `F1A10E6FDC63` | Draft requirements, roles and access matrix |
+| [Business Logic v1.0](../../analysis/business-logic-v1.0.md) | `F1A10E6FDC63` | Draft requirements, roles and access matrix |
 | [Git Guidelines](../git-guidelines.md) | `1DD760F74C2C` | Commit, branch, candidate and tag policy |
-| [Sense making](../sense-making.md) | `03C70A5A9291` | Research deliverable and CSV format |
+| [Sense making](../../planning/sense-making.md) | `03C70A5A9291` | Research deliverable and CSV format |
 
 **Verified** means observed locally or explicitly required in a named source. **Inferred** means a consequence or intended boundary deduced from it. **Unverified** covers claims that lack corroboration. Dates below record inspection of the available evidence.
 

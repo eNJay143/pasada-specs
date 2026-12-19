@@ -4,7 +4,7 @@
 
 **Confidence note:** Verified against Business Logic v1.0 and the local pre-commit snapshot on 2026-11-22 (source fingerprints in 00). The code wins (see 16).
 
-The [business brief](../business-logic-v1.0.md) requires Google Sign-In, location protection, retention limits, no per-user trails, aggregation thresholds and consent for any data resale. It names Data Privacy Act compliance as a requirement. The checkout contains no control implementation, compliance assessment or accepted risk decision.
+The [business brief](../../analysis/business-logic-v1.0.md) requires Google Sign-In, location protection, retention limits, no per-user trails, aggregation thresholds and consent for any data resale. It names Data Privacy Act compliance as a requirement. The checkout contains no control implementation, compliance assessment or accepted risk decision.
 
 | Change checklist | What could break | Evidence to capture |
 |---|---|---|

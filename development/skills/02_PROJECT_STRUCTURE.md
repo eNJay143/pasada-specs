@@ -14,10 +14,13 @@ pasada-ecosystem/                 workspace directory
   pasada-api/                     server repository
   pasada-web/                     web repository
   pasada-specs/                   shared specifications repository
-    business-logic-v1.0.md        product and access requirements
-    git-guidelines.md             commit and release policy
-    sense-making.md               environmental scan instructions
-    skills/                       numbered handoff documents and INBOX.md
+    analysis/
+      business-logic-v1.0.md      product and access requirements
+    development/
+      git-guidelines.md           commit and release policy
+      skills/                     numbered handoff documents and INBOX.md
+    planning/
+      sense-making.md             environmental scan instructions
 ```
 
 Put platform code in the matching product repository so its build and history travel together. No package layout or source naming convention has been established inside those repositories. Shared product decisions belong with the specs. The path reserved for the research output is `planning/sense-making.csv` inside specs. The file was absent on inspection.

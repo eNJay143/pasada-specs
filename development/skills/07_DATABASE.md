@@ -14,4 +14,4 @@
 | When may an aggregate be read or exported? | Document the threshold, where it is checked, and the resale-consent rule (09). | Small groups could expose a person's contribution. |
 | How does a schema change ship? | Record migration order, affected readers, recovery and index evidence with the first schema. | An older client or service may read an incompatible shape. |
 
-These are **inferred design checks** from the [business brief](../business-logic-v1.0.md). There is no verified command to migrate, delete, restore or profile a database here.
+These are **inferred design checks** from the [business brief](../../analysis/business-logic-v1.0.md). There is no verified command to migrate, delete, restore or profile a database here.

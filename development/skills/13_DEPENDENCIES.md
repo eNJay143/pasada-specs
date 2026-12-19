@@ -8,7 +8,7 @@ No product manifests, lockfiles, pinned versions or dependency-upgrade policy ex
 
 | Name in the sources | Reason it appears | Change or upgrade trap |
 |---|---|---|
-| Google Sign-In | Required sign-in capability in the [brief](../business-logic-v1.0.md). | No client SDK, backend verifier or version is selected. Record supported client/server combinations when adding the first integration (08–09). |
+| Google Sign-In | Required sign-in capability in the [brief](../../analysis/business-logic-v1.0.md). | No client SDK, backend verifier or version is selected. Record supported client/server combinations when adding the first integration (08–09). |
 | Git | Each child has its own repository. The release guide uses commits, annotated tags and promotion branches. | Preserve tags and branch semantics when changing release tooling or old approvals become hard to trace (04 #3–4). |
 | GitHub | The guide distinguishes tags and separately published Releases. | A created tag alone supplies no downloadable deployment artifact. See 10. |
 | PowerShell and ripgrep | Used for local inventory and verification in this edition. | These are authoring tools available during inspection. A future product build needs its own manifest and reproducible command. |

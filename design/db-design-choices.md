@@ -301,7 +301,7 @@ New migrations reach the server before every client has upgraded, so all changes
 
 ### SQL file versions
 
-Keep the files in `pasada-specs/db-schema/`. Database versions track schema history
+Keep the files in `pasada-specs/design/db-schema/`. Database versions track schema history
 independently of business-logic versions and product release tags.
 
 | Event | File | How to use it |
@@ -320,7 +320,7 @@ out of the committed export. Rehearse restoration in a disposable database befor
 
 ### Pasada pilot exceptions and database contract
 
-The [MVP baseline](db-schema/v1.0.0.sql) implements [business logic v1.1](business-logic-v1.1.md).
+The [MVP baseline](db-schema/v1.0.0.sql) implements [business logic v1.1](../analysis/business-logic-v1.1.md).
 The generic offline editing examples in this document apply only to datasets that allow
 offline writes. A late bus report could mislead waiting riders.
 
