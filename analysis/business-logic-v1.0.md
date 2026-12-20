@@ -1,6 +1,6 @@
 # Business Logic
 
-> Development of a Web and Android-based Crowdsourced PUV Proximity Alert Platform using Next.js, React, TypeScript, Tailwind CSS, and Supabase for Sogod–Ormoc Commuters
+> Development of a Web and Android-based Privacy-Preserving Crowdsourced Bus Sighting Platform using Next.js, React, TypeScript, Tailwind CSS, and Supabase for Sogod–Ormoc Metro Bus Commuters
 
 - Allowed Platforms: Web, Android
 

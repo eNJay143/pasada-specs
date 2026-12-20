@@ -1,6 +1,6 @@
 # Sense Making
 
-TITLE: Development of a Web and Android-based Crowdsourced PUV Proximity Alert Platform using Next.js, React, TypeScript, Tailwind CSS, and Supabase for Sogod–Ormoc Commuters
+TITLE: Development of a Web and Android-based Privacy-Preserving Crowdsourced Bus Sighting Platform using Next.js, React, TypeScript, Tailwind CSS, and Supabase for Sogod–Ormoc Metro Bus Commuters
 TEAM: Astrolab
 PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
